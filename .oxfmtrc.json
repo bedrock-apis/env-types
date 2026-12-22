@@ -1,0 +1,17 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    "ignorePatterns": [
+        "node_modules",
+        "libs/typescript",
+        "checks",
+    ],
+    "tabWidth": 4,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": true,
+    "printWidth": 140,
+    "insertFinalNewline": true,
+    "bracketSpacing": true,
+    "objectWrap": "preserve",
+    "endOfLine": "lf"
+}

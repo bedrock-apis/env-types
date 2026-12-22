@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "esnext",
+        "noLib": true,
+        "moduleResolution": "bundler",
+        "strict": true,
+        "noImplicitAny": true,
+        "noEmit": true
+    },
+    "include": ["*.d.ts"]
+}

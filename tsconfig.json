@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "strict": true,
+        "noImplicitAny": true,
+        "noEmit": true,
+        "types": ["@types/node"]
+    },
+    "include": ["scripts/**/*.ts"]
+}

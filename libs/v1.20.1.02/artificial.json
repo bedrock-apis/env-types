@@ -1,0 +1,6 @@
+[
+    "globalThis.Error.prototype.stack",
+    "globalThis.AggregateError.prototype.errors",
+    "globalThis.eval",
+    "globalThis.RegExp.prototype.lastIndex"
+]

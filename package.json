@@ -1,32 +1,46 @@
 {
-  "name": "@bedrock-apis/env-types",
-  "version": "1.1.0-rc",
-  "description": "A collection of environment-specific TypeScript type definitions for engines with non-standard versioning and selective feature support across versions.",
-  "main": "",
-  "types": "lib.d.ts",
-  "type": "module",
-  "keywords": [
-    "typescript",
-    "api-types",
-    "type-declarations",
-    "engine-types",
-    "script-api",
-    "bedrock"
-  ],
-  "files": [
-    "./lib.d.ts",
-    "./README.md",
-    "./LICENSE",
-    "./package.json"
-  ],
-  "author": "bedrock-apis",
-  "license": "Apache-2.0",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/bedrock-apis/env-types.git"
-  },
-  "bugs": {
-    "url": "https://github.com/bedrock-apis/env-types/issues"
-  },
-  "homepage": "https://github.com/bedrock-apis/env-types#readme"
+    "name": "@bedrock-apis/env-types",
+    "version": "1.1.0-rc",
+    "description": "A collection of environment-specific TypeScript type definitions for engines with non-standard versioning and selective feature support across versions.",
+    "keywords": [
+        "api-types",
+        "bedrock",
+        "engine-types",
+        "script-api",
+        "type-declarations",
+        "typescript"
+    ],
+    "homepage": "https://github.com/bedrock-apis/env-types#readme",
+    "bugs": {
+        "url": "https://github.com/bedrock-apis/env-types/issues"
+    },
+    "license": "Apache-2.0",
+    "author": "bedrock-apis",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/bedrock-apis/env-types.git"
+    },
+    "files": [
+        "./lib.d.ts",
+        "./README.md",
+        "./LICENSE",
+        "./package.json"
+    ],
+    "type": "module",
+    "main": "",
+    "types": "lib.d.ts",
+    "scripts": {
+        "gen": "rolldown -c && node dist/main-gen.js",
+        "build": "rolldown -c && node dist/build.js"
+    },
+    "devDependencies": {
+        "@bedrock-apis/bds-utils": "1.3.2-beta",
+        "@types/node": "^26.6.12",
+        "consola": "^3.4.2",
+        "oxfmt": "^0.83.0",
+        "oxlint": "^1.98.0",
+        "rolldown": "^1.5.1",
+        "ts-morph": "^28.0.0",
+        "typescript": "^7.1.2"
+    }
 }

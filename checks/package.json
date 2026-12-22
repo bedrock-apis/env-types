@@ -1,0 +1,9 @@
+{
+    "name": "checks",
+    "version": "1.0.0",
+    "type": "module",
+    "dependencies": {
+        "@bedrock-apis/env-types": "link:.."
+    },
+    "packageManager": "pnpm@12.30.1"
+}

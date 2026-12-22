@@ -1,0 +1,23 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "plugins": [
+        "typescript",
+        "unicorn",
+        "oxc"
+    ],
+    "categories": {
+        "correctness": "error"
+    },
+    "rules": {
+        "typescript/explicit-function-return-type": "error"
+    },
+    "env": {
+        "builtin": true
+    },
+    "ignorePatterns": [
+        "checks",
+        "lib",
+        "**/*.d.ts",
+        "checks"
+    ]
+}

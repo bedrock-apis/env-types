@@ -1,0 +1,2 @@
+- Some fixups are still missing for IntL (international localizations)
+- Symbols are not yet supported
