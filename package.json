@@ -1,6 +1,6 @@
 {
     "name": "@bedrock-apis/env-types",
-    "version": "1.20.1.2",
+    "version": "1.20.1",
     "description": "A collection of environment-specific TypeScript type definitions for engines with non-standard versioning and selective feature support across versions.",
     "keywords": [
         "api-types",
